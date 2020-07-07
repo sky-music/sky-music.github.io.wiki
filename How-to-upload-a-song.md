@@ -12,7 +12,7 @@ All the HTML files for the songs are located in the `songs` folder.
 
 Go to the songs folder: https://github.com/sky-music/sky-music.github.io/tree/master/songs and click <kbd>Upload files</kbd>
 
-![image|690x274](upload://pxEvMdXkVTPdvXv7JIlVvm9xVBF.png) 
+![image|690x274](https://raw.githubusercontent.com/sky-music/sky-music.github.io/master/assets/images/how_to_upload_1.png) 
 
 If you can, try to rename the file to replace spaces with dashes.
 
@@ -41,7 +41,7 @@ You can add this under the `<body>` tag of your song page, to put a logo and lin
 
 `../` means back to root folder.
 
-![screenshot of adding nav code|690x213](upload://2188ctWurz3348o9cv4APvL4ktq.png) 
+![screenshot of adding nav code|690x213](https://raw.githubusercontent.com/sky-music/sky-music.github.io/master/assets/images/how_to_upload_2.png) 
 
 Result:
 ![home%20logo|247x120](upload://pK5bvCspCf08pR3LzeaErhf7t05.png) 
@@ -52,7 +52,7 @@ Result:
 
 `index.md` is the home page for websites. 
 
-![image|690x190](upload://d9RHSRxh52FQBJTtte4m43yeDP4.png) 
+![image|690x190](https://raw.githubusercontent.com/sky-music/sky-music.github.io/master/assets/images/how_to_upload_3.png) 
 
 You can edit this code, and add it in a new line under the other songs to link your song.
 

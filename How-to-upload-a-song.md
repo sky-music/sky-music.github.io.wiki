@@ -43,8 +43,6 @@ You can add this under the `<body>` tag of your song page, to put a logo and lin
 
 ![screenshot of adding nav code|690x213](https://raw.githubusercontent.com/sky-music/sky-music.github.io/master/assets/images/how_to_upload_2.png) 
 
-Result:
-![home%20logo|247x120](upload://pK5bvCspCf08pR3LzeaErhf7t05.png) 
 
 ***
 
@@ -60,8 +58,6 @@ You can edit this code, and add it in a new line under the other songs to link y
 <li> <a href="./songs/SONGNAME.html"> SONGNAME </a> </li>
 ```
 
-Result:
-![image|678x190](upload://y5ok0hXfDNk60mHbilsRweKYU7E.png) 
 
 And you're done! :sparkles: 
 
